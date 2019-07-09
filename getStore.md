@@ -52,4 +52,37 @@ $storeResult = $GetStorifyOffersObj->getStore(
 );
 ```
 
+## Fetch stores by city
+
+Pass the `city` to fetch stores by city.
+
+### Example
+
+Fetch stores in city `Bangalore`.
+
+```php
+$storeResult = $GetStorifyOffersObj->getStore(
+  $storeid = null,
+  $storename = null,
+  $city = "Bangalore"
+);
+```
+
+## Fetch stores by city location
+
+Pass the `citylocation` to fetch stores by city.
+
+### Example
+
+Fetch stores in city location `Indiranagar`.
+
+```php
+$storeResult = $GetStorifyOffersObj->getStore(
+  $storeid = null,
+  $storename = null,
+  $city = null,
+  $citylocation = "Indiranagar"
+);
+```
+
 
