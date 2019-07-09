@@ -23,4 +23,16 @@ Note! You will get first few LIVE offers from your ACTIVE stores.
 $liveOffersResult = $GetStorifyOffersObj->getStore_With_Live_Offers();
 ```
 
+## Fetch LIVE offers from a specific store
 
+Pass the `storeid` to fetch LIVE offers from a specific store.
+
+### Example
+
+Fetch LIVE offers of a store having id `gsStore1`.
+
+```php
+$liveOffersResult = $GetStorifyOffersObj->getStore_With_Live_Offers(
+  $storeid = "gsStore1`
+);
+```
