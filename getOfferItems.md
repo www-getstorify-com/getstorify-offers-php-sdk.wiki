@@ -16,7 +16,7 @@ getOfferItems - This method will fetch all the items of an offer of ACTIVE store
 
 Pass `storeid` and `offerid` to fetch items of an offer of a store.
 
-Note! Offer can be LIVE or EXPIRED.
+Note! Offer can be LIVE or EXPIRED and items will be in ACTIVE state.
 
 ### Example
 
