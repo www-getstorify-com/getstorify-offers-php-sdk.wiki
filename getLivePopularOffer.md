@@ -13,7 +13,7 @@ getLivePopularOffer - This method will fetch all the LIVE popular offers of ACTI
 * page
 * pagelimit
 
-## Fetch popular offers
+## Fetch live popular offers
 
 Just call the `getLivePopularOffer()` method.
 
