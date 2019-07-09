@@ -16,6 +16,8 @@ getOfferItems - This method will fetch all the items of an offer of ACTIVE store
 
 Pass `storeid` and `offerid` to fetch items of an offer of a store.
 
+Note! Offer can be LIVE or EXPIRED.
+
 ### Example
 
 Fetch items of an offer having id `gsOffer1` of store having id `gsStore1`.
