@@ -23,3 +23,4 @@
 ### Offer
 
 * [getOffer](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getOffer)
+* [getLivePopularOffer](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getLivePopularOffer)
