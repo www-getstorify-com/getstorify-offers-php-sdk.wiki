@@ -27,4 +27,18 @@ $offerItemsResult = $GetStorifyOffersObj->getOfferItems(
 );
 ```
 
+## Fetch specific item of the offer
 
+Pass the `offer_itemid` to fetch specific item of an offer.
+
+### Example
+
+Fetch item having id `gsItem1` of an offer having id `gsOffer1` of the store having id `gsStore1`.
+
+```php
+$offerItemsResult = $GetStorifyOffersObj->getOfferItems(
+  $storeid = "gsStore1",
+  $offerid = "gsOffer1",
+  $offer_itemid = "gsItem1"
+);
+```
