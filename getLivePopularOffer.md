@@ -86,5 +86,21 @@ $offersResult = $GetStorifyOffersObj->getLivePopularOffer(
 );
 ```
 
+## Fetch live popular offers by city location of stores
 
+Pass `store_citylocation` to fetch live popular offers by city location of stores.
+
+### Example
+
+Fetch live popular offers running in stores that have city location as `Indiranagar`.
+
+```php
+$offersResult = $GetStorifyOffersObj->getLivePopularOffer(
+  $storeid = null,
+  $offerid = null,
+  $offertitle = null,
+  $store_city = null,
+  $store_citylocation = "Indiranagar"
+);
+```
 
