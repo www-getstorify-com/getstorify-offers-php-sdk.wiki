@@ -39,6 +39,22 @@ $offersResult = $GetStorifyOffersObj->getOffer(
 );
 ```
 
+## Fetch specific offer
+
+Pass the `offerid` to fetch specific offer.
+
+### Example
+
+Fetch offer having id `gsOffer1`.
+
+```php
+$offersResult = $GetStorifyOffersObj->getOffer(
+  $storeid = null,
+  $offerid = "gsOffer1"
+);
+```
+
+
 
 
 
