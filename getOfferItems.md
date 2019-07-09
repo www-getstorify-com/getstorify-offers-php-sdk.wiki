@@ -4,10 +4,11 @@ getOfferItems - This method will fetch all the items of an offer of ACTIVE store
 
 ## Parameters:
 
-* storeid
-* offerid
+* storeid (Mandatory)
+* offerid (Mandatory)
 * offer_itemid
 * offer_item_name
 * item_categoryid
 * page
 * pagelimit
+
