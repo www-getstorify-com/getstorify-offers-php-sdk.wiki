@@ -54,7 +54,21 @@ $offersResult = $GetStorifyOffersObj->getOffer(
 );
 ```
 
+## Fetch offer by title
 
+Pass the `offertitle` to fetch offers by title.
+
+### Example
+
+Fetch offers having title `Sale`.
+
+```php
+$offersResult = $GetStorifyOffersObj->getOffer(
+  $storeid = null,
+  $offerid = null,
+  $offertitle = "Sale"
+);
+```
 
 
 
