@@ -62,7 +62,7 @@ $offerItemsResult = $GetStorifyOffersObj->getOfferItems(
 );
 ```
 
-## Fetch items by category
+## Fetch items by category id
 
 Pass `item_categoryid` to fetch items by category id.
 
