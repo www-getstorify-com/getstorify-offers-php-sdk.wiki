@@ -51,7 +51,7 @@ Pass the `offer_itemname` to fetch items by name of an offer.
 
 ### Example
 
-Fetch items having name `Protein` of an offer.
+Fetch items of an offer having name `Protein`.
 
 ```php
 $offerItemsResult = $GetStorifyOffersObj->getOfferItems(
