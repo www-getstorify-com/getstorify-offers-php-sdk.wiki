@@ -4,3 +4,9 @@
 * [Getting Started](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/Getting-Started)
 * [Response from server](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/Response-from-server)
 * [Sample Code](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/Sample-Code)
+
+## API Methods
+
+### Access Token
+
+* [getAccessToken](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getAccessToken)
