@@ -60,6 +60,25 @@ $offerItemsResult = $GetStorifyOffersObj->getOfferItems(
 );
 ```
 
+## Fetch items by category
+
+Pass `item_categoryid` to fetch items by category id.
+
+### Example
+
+Fetch items that have category id `Foodgrains`.
+
+```php
+$offerItemsResult = $GetStorifyOffersObj->getOfferItems(
+  $storeid = "gsStore1",
+  $offerid = "gsOffer1",
+  $offer_itemid = null,
+  $offer_itemname = null,
+  $item_categoryid = "Foodgrains"
+);
+```
+
+
 
 
 
