@@ -12,3 +12,19 @@ getOfferItems - This method will fetch all the items of an offer of ACTIVE store
 * page
 * pagelimit
 
+## Fetch items of an offer of a store
+
+Pass `storeid` and `offerid` to fetch items of an offer of a store.
+
+### Example
+
+Fetch items of an offer having id `gsOffer1` of store having id `gsStore1`.
+
+```php
+$offerItemsResult = $GetStorifyOffersObj->getOfferItems(
+  $storeid = "gsStore1",
+  $offerid = "gsOffer1"
+);
+```
+
+
