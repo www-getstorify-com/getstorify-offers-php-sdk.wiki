@@ -92,5 +92,22 @@ $offersResult = $GetStorifyOffersObj->getOffer(
 );
 ```
 
+## Fetch offers by store city
+
+Pass `store_city` to fetch offers by store city.
+
+### Example
+
+Fetch offers of stores that are in city `Bangalore`.
+
+```php
+$offersResult = $GetStorifyOffersObj->getOffer(
+  $storeid = null,
+  $offerid = null,
+  $offertitle = null,
+  $offerstatus = null,
+  $store_city = "Bangalore"
+);
+```
 
 
