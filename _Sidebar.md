@@ -10,3 +10,7 @@
 ### Access Token
 
 * [getAccessToken](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getAccessToken)
+
+### User
+
+* [getUserDetail](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getUserDetail)
