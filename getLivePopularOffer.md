@@ -7,7 +7,6 @@ getLivePopularOffer - This method will fetch all the LIVE popular offers of ACTI
 * storeid
 * offerid
 * offertitle
-* offerstatus
 * store_city
 * store_citylocation
 * page
@@ -69,5 +68,8 @@ $offersResult = $GetStorifyOffersObj->getLivePopularOffer(
   $offertitle = "Sale"
 );
 ```
+
+
+
 
 
