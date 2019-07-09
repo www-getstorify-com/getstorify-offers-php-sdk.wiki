@@ -18,3 +18,4 @@
 ### Store
 
 * [getStore](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getStore)
+* [getStore_With_Live_Offers](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getStore_With_Live_Offers)
