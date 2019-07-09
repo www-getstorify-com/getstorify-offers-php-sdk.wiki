@@ -11,3 +11,14 @@ getStore - This will fetch stores of the user.
 * page
 * pagelimit
 
+## Fetch stores
+
+Just call the `getStore()` method.
+
+Note! You will get first few stores from your account on getStorify.
+
+### Example
+
+```php
+$storeResult = $GetStorifyOffersObj->getStore();
+```
