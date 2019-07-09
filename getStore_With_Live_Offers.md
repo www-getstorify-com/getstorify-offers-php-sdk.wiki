@@ -33,6 +33,22 @@ Fetch LIVE offers of a store having id `gsStore1`.
 
 ```php
 $liveOffersResult = $GetStorifyOffersObj->getStore_With_Live_Offers(
-  $storeid = "gsStore1`
+  $storeid = "gsStore1"
 );
 ```
+
+## Fetch LIVE offers by store name
+
+Pass the `storename` to fetch LIVE offers by store name.
+
+### Example
+
+Fetch LIVE offers by store name `Grocery`.
+
+```php
+$liveOffersResult = $GetStorifyOffersObj->getStore_With_Live_Offers(
+  $storeid = null,
+  $storename = "Grocery"
+);
+```
+
