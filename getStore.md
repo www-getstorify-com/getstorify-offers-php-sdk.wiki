@@ -22,3 +22,19 @@ Note! You will get first few stores from your account on getStorify.
 ```php
 $storeResult = $GetStorifyOffersObj->getStore();
 ```
+
+## Fetch specific store
+
+Pass the `storeid` to fetch a specific store.
+
+### Example
+
+Fetch store having id `gsStore1`.
+
+```php
+$storeResult = $GetStorifyOffersObj->getStore(
+  $storeid = "gsStore1"
+);
+```
+
+
