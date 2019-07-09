@@ -25,3 +25,22 @@ Note! You will get first few offers (LIVE, EXPIRED) from your account on getStor
 $offersResult = $GetStorifyOffersObj->getOffer();
 ```
 
+## Fetch offers of a specific store
+
+Pass the `storeid` to fetch the offers of a specific store.
+
+### Example
+
+Fetch offers of a store having id `gsStore1`.
+
+```php
+$offersResult = $GetStorifyOffersObj->getOffer(
+  $storeid = "gsStore1"
+);
+```
+
+
+
+
+
+
