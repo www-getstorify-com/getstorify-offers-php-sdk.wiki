@@ -27,5 +27,5 @@
 
 ### Offer Items
 
-[getOfferItems](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getOfferItems)
+* [getOfferItems](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getOfferItems)
 
