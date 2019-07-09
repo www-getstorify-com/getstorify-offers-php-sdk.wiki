@@ -104,3 +104,41 @@ $offersResult = $GetStorifyOffersObj->getLivePopularOffer(
 );
 ```
 
+## Fetch live popular offers page wise
+
+By default, each `page` will hold max 10 records. So, page 1 will return first 10 offers. Page 2 will return the next 10 and so on.
+
+### Example
+
+Fetching page 1.
+
+```php
+$offersResult = $GetStorifyOffersObj->getLivePopularOffer(
+  $storeid = null,
+  $offerid = null,
+  $offertitle = null,
+  $store_city = null,
+  $store_citylocation = null,
+  $page = 1
+);
+```
+
+## Fetch live popular offers with page limit
+
+Pre page can have max 10 records. Pass the `pagelimit` to control the total records fetched per page.
+
+### Example
+
+Fetching 5 records per page.
+
+```php
+$offersResult = $GetStorifyOffersObj->getLivePopularOffer(
+  $storeid = null,
+  $offerid = null,
+  $offertitle = null,
+  $store_city = null,
+  $store_citylocation = null,
+  $page = 1,
+  $pagelimit = 5
+);
+```
