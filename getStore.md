@@ -37,4 +37,19 @@ $storeResult = $GetStorifyOffersObj->getStore(
 );
 ```
 
+## Fetch stores by name
+
+Pass the `storename` to fetch stores by name.
+
+### Example
+
+Fetch stores having name `Grocery`.
+
+```php
+$storeResult = $GetStorifyOffersObj->getStore(
+  $storeid = null,
+  $storename = "Grocery"
+);
+```
+
 
