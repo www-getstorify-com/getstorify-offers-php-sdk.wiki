@@ -7,7 +7,7 @@ getOfferItems - This method will fetch all the items of an offer of ACTIVE store
 * storeid (Mandatory)
 * offerid (Mandatory)
 * offer_itemid
-* offer_item_name
+* offer_itemname
 * item_categoryid
 * page
 * pagelimit
@@ -42,3 +42,24 @@ $offerItemsResult = $GetStorifyOffersObj->getOfferItems(
   $offer_itemid = "gsItem1"
 );
 ```
+
+## Fetch items by name of an offer
+
+Pass the `offer_itemname` to fetch items by name of an offer.
+
+### Example
+
+Fetch items having name `Protein` of an offer.
+
+```php
+$offerItemsResult = $GetStorifyOffersObj->getOfferItems(
+  $storeid = "gsStore1",
+  $offerid = "gsOffer1",
+  $offer_itemid = null,
+  $offer_itemname = "Protein"
+);
+```
+
+
+
+
