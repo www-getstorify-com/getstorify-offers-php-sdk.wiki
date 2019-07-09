@@ -70,7 +70,27 @@ $offersResult = $GetStorifyOffersObj->getOffer(
 );
 ```
 
+## Fetch offers by status
 
+Pass the `offerstatus` to fetch offers by status.
+
+Following values can be used to fetch offers by status.
+
+* LIVE
+* EXPIRED
+
+### Example
+
+Fetch LIVE offers.
+
+```php
+$offersResult = $GetStorifyOffersObj->getOffer(
+  $storeid = null,
+  $offerid = null,
+  $offertitle = null,
+  $offerstatus = "LIVE"
+);
+```
 
 
 
