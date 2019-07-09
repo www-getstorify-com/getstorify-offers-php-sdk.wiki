@@ -54,6 +54,20 @@ $offersResult = $GetStorifyOffersObj->getLivePopularOffer(
 );
 ```
 
+## Fetch live popular offer by title
 
+Pass the `offertitle` to fetch live popular offers by title.
+
+### Example
+
+Fetch live popular offers having title `Sale`.
+
+```php
+$offersResult = $GetStorifyOffersObj->getLivePopularOffer(
+  $storeid = null,
+  $offerid = null,
+  $offertitle = "Sale"
+);
+```
 
 
