@@ -27,7 +27,7 @@ $offerItemsResult = $GetStorifyOffersObj->getOfferItems(
 );
 ```
 
-## Fetch specific item of the offer
+## Fetch specific item of an offer
 
 Pass the `offer_itemid` to fetch specific item of an offer.
 
