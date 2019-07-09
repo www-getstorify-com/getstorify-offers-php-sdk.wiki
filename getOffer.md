@@ -129,7 +129,7 @@ $offersResult = $GetStorifyOffersObj->getOffer(
 );
 ```
 
-## Fetch offers by page wise
+## Fetch offers page wise
 
 By default, each `page` will hold max 10 records. So, page 1 will return first 10 offers. Page 2 will return the next 10 and so on.
 
