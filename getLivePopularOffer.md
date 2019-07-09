@@ -39,3 +39,21 @@ $offersResult = $GetStorifyOffersObj->getLivePopularOffer(
 );
 ```
 
+## Fetch specific live popular offer
+
+Pass the `offerid` to fetch specific live popular offer.
+
+### Example
+
+Fetch live popular offer having id `gsOffer1`.
+
+```php
+$offersResult = $GetStorifyOffersObj->getLivePopularOffer(
+  $storeid = null,
+  $offerid = "gsOffer1"
+);
+```
+
+
+
+
