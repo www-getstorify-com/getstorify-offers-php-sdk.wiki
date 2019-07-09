@@ -14,3 +14,7 @@
 ### User
 
 * [getUserDetail](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getUserDetail)
+
+### Store
+
+* [getStore](https://github.com/www-getstorify-com/getstorify-offers-php-sdk/wiki/getStore)
