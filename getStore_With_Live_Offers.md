@@ -68,3 +68,24 @@ $liveOffersResult = $GetStorifyOffersObj->getStore_With_Live_Offers(
 );
 ```
 
+## Fetch LIVE offers by store city location
+
+Pass the `citylocation` to fetch LIVE offers by city location of stores.
+
+### Example
+
+Fetch LIVE offers of stores in city location `Indiranagar`.
+
+```php
+$liveOffersResult = $GetStorifyOffersObj->getStore_With_Live_Offers(
+  $storeid = null,
+  $storename = null,
+  $city = null,
+  $citylocation = "Indiranagar"
+);
+```
+
+
+
+
+
